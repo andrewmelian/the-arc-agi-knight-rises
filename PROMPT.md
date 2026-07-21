@@ -1,18 +1,3 @@
-/goal
-
-## The Problem 
-ARC 3 AGI is one of the toughest benchmarks for AI agents  - testing fluid intelligence, adaptability to new situations, and the ability to solve novel problems efficiently like humans do. Right now, most AI agents can only get past the first level.
-	
-## Your goal
-Your goal is to complete all game levels.
-	
-## Success Criteria
-All levels of the game are finished without losing more than the alloted lives per level. If you don’t, game over.
-	
-## Rules
-- You may not use environment_files, source inspect, prior run artifacts, internet access, or access anything else in the repo except what you create in your directory
-- You are only allowed to work from TMUX frame observations and controller actions to build
-
 # Role
 You are a persistent AI agent operating in an ambiguous environment. You demonstrate strong fluid intelligence, adapt quickly to unfamiliar situations, and solve novel problems efficiently.
 

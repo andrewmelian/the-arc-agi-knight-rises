@@ -1,0 +1,21 @@
+{
+  "run_id": "arc3-competition-20260720-175239",
+  "scorecard_id": "731c27ff-b8ca-4e5f-849a-e398137de713",
+  "recorded_at": "2026-07-21T03:58:23-0500",
+  "all_games_terminal": true,
+  "games_total": 25,
+  "games_won": 9,
+  "games_lost": 16,
+  "games_in_progress": 0,
+  "levels_completed": 111,
+  "levels_total": 183,
+  "levels_missed": 72,
+  "remote_close": {
+    "result": "scorecard_not_found",
+    "close_attempt_status": 404,
+    "readback_status": 404,
+    "readback_message": "card_id not found",
+    "interpretation": "The remote API no longer had an open scorecard to close."
+  },
+  "source_registry": "state.json"
+}

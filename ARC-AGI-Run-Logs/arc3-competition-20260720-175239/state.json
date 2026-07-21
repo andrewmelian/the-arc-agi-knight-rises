@@ -1,0 +1,411 @@
+{
+  "expected_game_count": 25,
+  "games": {
+    "ar25-0c556536": {
+      "actions": [
+        "ACTION1",
+        "ACTION2",
+        "ACTION3",
+        "ACTION4",
+        "ACTION5",
+        "ACTION6",
+        "ACTION7"
+      ],
+      "game_id": "ar25-0c556536",
+      "last_action": "ACTION1",
+      "levels_completed": 8,
+      "session": "arc-ar25-0c556536-api-20260720-175239-01",
+      "state": "WIN",
+      "steps": 277,
+      "win_levels": 8
+    },
+    "bp35-0a0ad940": {
+      "actions": [
+        "ACTION3",
+        "ACTION4",
+        "ACTION6",
+        "ACTION7"
+      ],
+      "game_id": "bp35-0a0ad940",
+      "last_action": "ACTION3",
+      "levels_completed": 1,
+      "session": "arc-bp35-0a0ad940-api-20260720-175239-02",
+      "state": "GAME_OVER",
+      "steps": 55,
+      "win_levels": 9
+    },
+    "cd82-fb555c5d": {
+      "actions": [
+        "ACTION1",
+        "ACTION2",
+        "ACTION3",
+        "ACTION4",
+        "ACTION5",
+        "ACTION6"
+      ],
+      "game_id": "cd82-fb555c5d",
+      "last_action": "ACTION6",
+      "levels_completed": 6,
+      "session": "arc-cd82-fb555c5d-api-20260720-175239-03",
+      "state": "WIN",
+      "steps": 144,
+      "win_levels": 6
+    },
+    "cn04-2fe56bfb": {
+      "actions": [
+        "ACTION1",
+        "ACTION2",
+        "ACTION3",
+        "ACTION4",
+        "ACTION5",
+        "ACTION6"
+      ],
+      "game_id": "cn04-2fe56bfb",
+      "last_action": "ACTION3",
+      "levels_completed": 6,
+      "session": "arc-cn04-2fe56bfb-api-20260720-175239-04",
+      "state": "WIN",
+      "steps": 250,
+      "win_levels": 6
+    },
+    "dc22-fdcac232": {
+      "actions": [
+        "ACTION1",
+        "ACTION2",
+        "ACTION3",
+        "ACTION4",
+        "ACTION6"
+      ],
+      "game_id": "dc22-fdcac232",
+      "last_action": "ACTION2",
+      "levels_completed": 5,
+      "session": "arc-dc22-fdcac232-api-20260720-175239-05",
+      "state": "GAME_OVER",
+      "steps": 1283,
+      "win_levels": 6
+    },
+    "ft09-0d8bbf25": {
+      "actions": [
+        "ACTION6"
+      ],
+      "game_id": "ft09-0d8bbf25",
+      "last_action": "ACTION6",
+      "levels_completed": 6,
+      "session": "arc-ft09-0d8bbf25-api-20260720-175239-06",
+      "state": "WIN",
+      "steps": 127,
+      "win_levels": 6
+    },
+    "g50t-5849a774": {
+      "actions": [
+        "ACTION1",
+        "ACTION2",
+        "ACTION3",
+        "ACTION4",
+        "ACTION5"
+      ],
+      "game_id": "g50t-5849a774",
+      "last_action": "ACTION1",
+      "levels_completed": 2,
+      "session": "arc-g50t-5849a774-api-20260720-175239-07",
+      "state": "GAME_OVER",
+      "steps": 293,
+      "win_levels": 7
+    },
+    "ka59-38d34dbb": {
+      "actions": [
+        "ACTION1",
+        "ACTION2",
+        "ACTION3",
+        "ACTION4",
+        "ACTION6"
+      ],
+      "game_id": "ka59-38d34dbb",
+      "last_action": "ACTION6",
+      "levels_completed": 0,
+      "session": "arc-ka59-38d34dbb-api-20260720-175239-08",
+      "state": "GAME_OVER",
+      "steps": 100,
+      "win_levels": 7
+    },
+    "lf52-271a04aa": {
+      "actions": [
+        "ACTION1",
+        "ACTION2",
+        "ACTION3",
+        "ACTION4",
+        "ACTION6",
+        "ACTION7"
+      ],
+      "game_id": "lf52-271a04aa",
+      "last_action": "ACTION3",
+      "levels_completed": 6,
+      "session": "arc-lf52-271a04aa-api-20260720-175239-09",
+      "state": "GAME_OVER",
+      "steps": 1286,
+      "win_levels": 10
+    },
+    "lp85-305b61c3": {
+      "actions": [
+        "ACTION6"
+      ],
+      "game_id": "lp85-305b61c3",
+      "last_action": "ACTION6",
+      "levels_completed": 8,
+      "session": "arc-lp85-305b61c3-api-20260720-175239-10",
+      "state": "WIN",
+      "steps": 154,
+      "win_levels": 8
+    },
+    "ls20-9607627b": {
+      "actions": [
+        "ACTION1",
+        "ACTION2",
+        "ACTION3",
+        "ACTION4"
+      ],
+      "game_id": "ls20-9607627b",
+      "last_action": "ACTION2",
+      "levels_completed": 4,
+      "session": "arc-ls20-9607627b-api-20260720-175239-11",
+      "state": "GAME_OVER",
+      "steps": 579,
+      "win_levels": 7
+    },
+    "m0r0-492f87ba": {
+      "actions": [
+        "ACTION1",
+        "ACTION2",
+        "ACTION3",
+        "ACTION4",
+        "ACTION5",
+        "ACTION6"
+      ],
+      "game_id": "m0r0-492f87ba",
+      "last_action": "ACTION3",
+      "levels_completed": 6,
+      "session": "arc-m0r0-492f87ba-api-20260720-175239-12",
+      "state": "WIN",
+      "steps": 291,
+      "win_levels": 6
+    },
+    "r11l-495a7899": {
+      "actions": [
+        "ACTION6"
+      ],
+      "game_id": "r11l-495a7899",
+      "last_action": "ACTION6",
+      "levels_completed": 5,
+      "session": "arc-r11l-495a7899-api-20260720-175239-13",
+      "state": "GAME_OVER",
+      "steps": 212,
+      "win_levels": 6
+    },
+    "re86-8af5384d": {
+      "actions": [
+        "ACTION1",
+        "ACTION2",
+        "ACTION3",
+        "ACTION4",
+        "ACTION5"
+      ],
+      "game_id": "re86-8af5384d",
+      "last_action": "ACTION2",
+      "levels_completed": 8,
+      "session": "arc-re86-8af5384d-api-20260720-175239-14",
+      "state": "WIN",
+      "steps": 789,
+      "win_levels": 8
+    },
+    "s5i5-18d95033": {
+      "actions": [
+        "ACTION6"
+      ],
+      "game_id": "s5i5-18d95033",
+      "last_action": "ACTION6",
+      "levels_completed": 8,
+      "session": "arc-s5i5-18d95033-api-20260720-175239-15",
+      "state": "WIN",
+      "steps": 331,
+      "win_levels": 8
+    },
+    "sb26-7fbdac44": {
+      "actions": [
+        "ACTION5",
+        "ACTION6",
+        "ACTION7"
+      ],
+      "game_id": "sb26-7fbdac44",
+      "last_action": "ACTION5",
+      "levels_completed": 1,
+      "session": "arc-sb26-7fbdac44-api-20260720-175239-16",
+      "state": "GAME_OVER",
+      "steps": 80,
+      "win_levels": 8
+    },
+    "sc25-635fd71a": {
+      "actions": [
+        "ACTION1",
+        "ACTION2",
+        "ACTION3",
+        "ACTION4",
+        "ACTION6"
+      ],
+      "game_id": "sc25-635fd71a",
+      "last_action": "ACTION4",
+      "levels_completed": 3,
+      "session": "arc-sc25-635fd71a-api-20260720-175239-17",
+      "state": "GAME_OVER",
+      "steps": 88,
+      "win_levels": 6
+    },
+    "sk48-d8078629": {
+      "actions": [
+        "ACTION1",
+        "ACTION2",
+        "ACTION3",
+        "ACTION4",
+        "ACTION6",
+        "ACTION7"
+      ],
+      "game_id": "sk48-d8078629",
+      "last_action": "ACTION1",
+      "levels_completed": 3,
+      "session": "arc-sk48-d8078629-api-20260720-175239-18",
+      "state": "GAME_OVER",
+      "steps": 525,
+      "win_levels": 8
+    },
+    "sp80-589a99af": {
+      "actions": [
+        "ACTION1",
+        "ACTION2",
+        "ACTION3",
+        "ACTION4",
+        "ACTION5",
+        "ACTION6"
+      ],
+      "game_id": "sp80-589a99af",
+      "last_action": "ACTION5",
+      "levels_completed": 1,
+      "session": "arc-sp80-589a99af-api-20260720-175239-19",
+      "state": "GAME_OVER",
+      "steps": 45,
+      "win_levels": 6
+    },
+    "su15-1944f8ab": {
+      "actions": [
+        "ACTION6",
+        "ACTION7"
+      ],
+      "game_id": "su15-1944f8ab",
+      "last_action": "ACTION6",
+      "levels_completed": 7,
+      "session": "arc-su15-1944f8ab-api-20260720-175239-20",
+      "state": "GAME_OVER",
+      "steps": 177,
+      "win_levels": 9
+    },
+    "tn36-ef4dde99": {
+      "actions": [
+        "ACTION6"
+      ],
+      "game_id": "tn36-ef4dde99",
+      "last_action": "ACTION6",
+      "levels_completed": 0,
+      "session": "arc-tn36-ef4dde99-api-20260720-175239-21",
+      "state": "GAME_OVER",
+      "steps": 61,
+      "win_levels": 7
+    },
+    "tr87-cd924810": {
+      "actions": [
+        "ACTION1",
+        "ACTION2",
+        "ACTION3",
+        "ACTION4"
+      ],
+      "game_id": "tr87-cd924810",
+      "last_action": "ACTION4",
+      "levels_completed": 4,
+      "session": "arc-tr87-cd924810-api-20260720-175239-22",
+      "state": "GAME_OVER",
+      "steps": 383,
+      "win_levels": 6
+    },
+    "tu93-0768757b": {
+      "actions": [
+        "ACTION1",
+        "ACTION2",
+        "ACTION3",
+        "ACTION4"
+      ],
+      "game_id": "tu93-0768757b",
+      "last_action": "ACTION3",
+      "levels_completed": 2,
+      "session": "arc-tu93-0768757b-api-20260720-175239-23",
+      "state": "GAME_OVER",
+      "steps": 45,
+      "win_levels": 9
+    },
+    "vc33-5430563c": {
+      "actions": [
+        "ACTION6"
+      ],
+      "game_id": "vc33-5430563c",
+      "last_action": "ACTION6",
+      "levels_completed": 7,
+      "session": "arc-vc33-5430563c-api-20260720-175239-24",
+      "state": "WIN",
+      "steps": 257,
+      "win_levels": 7
+    },
+    "wa30-ee6fef47": {
+      "actions": [
+        "ACTION1",
+        "ACTION2",
+        "ACTION3",
+        "ACTION4",
+        "ACTION5"
+      ],
+      "game_id": "wa30-ee6fef47",
+      "last_action": "ACTION3",
+      "levels_completed": 4,
+      "session": "arc-wa30-ee6fef47-api-20260720-175239-25",
+      "state": "GAME_OVER",
+      "steps": 360,
+      "win_levels": 9
+    }
+  },
+  "make_counts": {
+    "ar25-0c556536": 1,
+    "bp35-0a0ad940": 1,
+    "cd82-fb555c5d": 1,
+    "cn04-2fe56bfb": 1,
+    "dc22-fdcac232": 1,
+    "ft09-0d8bbf25": 1,
+    "g50t-5849a774": 1,
+    "ka59-38d34dbb": 1,
+    "lf52-271a04aa": 1,
+    "lp85-305b61c3": 1,
+    "ls20-9607627b": 1,
+    "m0r0-492f87ba": 1,
+    "r11l-495a7899": 1,
+    "re86-8af5384d": 1,
+    "s5i5-18d95033": 1,
+    "sb26-7fbdac44": 1,
+    "sc25-635fd71a": 1,
+    "sk48-d8078629": 1,
+    "sp80-589a99af": 1,
+    "su15-1944f8ab": 1,
+    "tn36-ef4dde99": 1,
+    "tr87-cd924810": 1,
+    "tu93-0768757b": 1,
+    "vc33-5430563c": 1,
+    "wa30-ee6fef47": 1
+  },
+  "mode": "competition",
+  "run_id": "arc3-competition-20260720-175239",
+  "status": "running",
+  "updated_at": 1784623890.0770361
+}

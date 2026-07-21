@@ -1,0 +1,13 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+.venv/
+.matplotlib/
+__pycache__/
+*.py[cod]
+
+# Generated ARC run credentials and local coordinator state
+ARC-AGI-Run-Logs/**/clients/
+ARC-AGI-Run-Logs/**/coordinator-private.json
+ARC-AGI-Run-Logs/**/endpoint.json
